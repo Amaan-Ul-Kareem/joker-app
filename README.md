@@ -1,4 +1,4 @@
-#🎭 joker-app
+# joker-app🎭
 A professional React joke-generator featuring interactive 'reveal' mechanics, CSS animations, and robust API error handling.
 
 A modern, interactive React application that fetches random jokes from the Official Joke API. This project focuses on a clean user experience and demonstrates professional React patterns like state management for loading and error handling.
